@@ -81,7 +81,7 @@ Measured in October 2026.
 - 🔎 `sitemap.xml`, `robots.txt`, a canonical link, Open Graph and Twitter cards, and structured data (schema.org Person and WebSite).
 - ↪️ Old pages (`/portfolio.html`, `/resume.html`, `/blog.html`) redirect to the matching part of this page.
 
-## 🗂️ Project structure
+## 🗂️ Project structure 
 
 <details>
 <summary>Click to open</summary>
