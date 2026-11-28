@@ -82,7 +82,7 @@ Measured in October 2026.
 - ↪️ Old pages (`/portfolio.html`, `/resume.html`, `/blog.html`) redirect to the matching part of this page.
 
 ## 🗂️ Project structure 
-    
+     
 <details>
 <summary>Click to open</summary>
 
